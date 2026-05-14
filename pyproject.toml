@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torchzcore"
+version = "0.1.0"
+description = "Differentiable PyTorch fixed z-coordinate ocean core prototype with autodiff TLM and adjoint utilities."
+requires-python = ">=3.10"
+dependencies = ["torch", "PyYAML"]
+
+[project.optional-dependencies]
+test = ["pytest", "netCDF4"]
+plot = ["matplotlib"]
+io = ["netCDF4"]
+
+[tool.setuptools]
+package-dir = {"" = "python"}
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/torchzcore"]
+pythonpath = ["python"]

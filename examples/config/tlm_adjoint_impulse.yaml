@@ -1,0 +1,29 @@
+fixtures:
+  hgrid_path: /home/gvernier/sandboxes/i-jedi/build/ijedi/test/data_generated/mom6/ocean_hgrid.nc
+  topog_path: /home/gvernier/sandboxes/i-jedi/build/ijedi/test/data_generated/mom6/ocean_topog.nc
+  restart_path: /home/gvernier/sandboxes/soca/test/Data/72x35x25/restarts/MOM.res.nc
+
+model:
+  vertical_diffusivity: 0.0
+  barotropic_substeps: 40
+  tracer_advection: plm
+
+parameters:
+  dt: 3600.0
+  viscosity: 2.0e-3
+  diffusivity: 1.0e-3
+  drag: 2.0e-4
+  alpha: 2.0e-4
+  beta: 8.0e-4
+  gravity: 9.81
+
+run:
+  impulse_steps: 24
+  min_active_thickness: 1.0
+  impulse_target: eta
+  impulse_level: 0
+  impulse_width_degrees: 16.0
+
+plot:
+  horizontal_color_scale: 0.25
+  continent_color: 0.82

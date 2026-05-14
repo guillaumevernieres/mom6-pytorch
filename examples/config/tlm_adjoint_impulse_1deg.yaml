@@ -1,0 +1,30 @@
+fixtures:
+  hgrid_path: /home/gvernier/data/mom6_100/cpcmom6/ocean_hgrid.nc
+  topog_path: /home/gvernier/data/mom6_100/cpcmom6/topog.nc
+  restart_path: /home/gvernier/data/mom6_100/cpcmom6/ocn.bkg.2026042212_10L.nc
+
+model:
+  vertical_diffusivity: 1.0
+  barotropic_substeps: 100
+  tracer_advection: plm
+
+parameters:
+  dt: 900.0
+  viscosity: 2.0e-3
+  diffusivity: 1.0e-3
+  drag: 2.0e-4
+  alpha: 2.0e-4
+  beta: 8.0e-4
+  gravity: 9.81
+
+run:
+  impulse_steps: 6
+  min_active_thickness: 1.0
+  impulse_target: T
+  impulse_level: 0
+  impulse_width_degrees: 3.0
+
+
+plot:
+  horizontal_color_scale: 0.25
+  continent_color: 0.82
